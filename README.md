@@ -1,6 +1,6 @@
 # Loading Screen Pro
 
-<img width="1920" height="1080" alt="LoadingScreen-Thumb" src="https://github.com/user-attachments/assets/9e6bab7c-211f-45e9-86b4-01e12beb5436" />
+<img width="1920" height="1080" alt="LoadingScreen-Thumb" src="https://github.com/user-attachments/assets/c815aa85-5b33-445e-913e-0e4e3d8ea411" />
 
 Professional loading screen plugin for **Unreal Engine**.
 
